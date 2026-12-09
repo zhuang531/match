@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>逆水寒手游帮会插旗赛管理系统｜牛牛利亚共和国</title><meta name="description" content="免费的逆水寒手游帮会插旗赛管理工具。支持玩家名单、随机1v1小组赛、BO3点击计分、BO1加赛、自适应八强或十六强淘汰赛树状图、冠军季军赛和奖励管理。每位访客独立使用。"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#fff8f2"><meta property="og:type" content="website"><meta property="og:title" content="逆水寒手游帮会插旗赛管理系统｜牛牛利亚共和国"><meta property="og:description" content="免费在线创建帮会插旗赛：随机抽签、比分录入、八强或十六强树状对阵、奖励管理。"><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>逆水寒手游帮会交流赛管理系统｜牛牛利亚共和国</title><meta name="description" content="免费的逆水寒手游帮会交流赛管理工具。支持玩家名单、随机1v1小组赛、BO3点击计分、BO1加赛、自适应八强或十六强淘汰赛树状图、冠军季军赛和奖励管理。每位访客独立使用。"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#fff8f2"><meta property="og:type" content="website"><meta property="og:title" content="逆水寒手游帮会交流赛管理系统｜牛牛利亚共和国"><meta property="og:description" content="免费在线创建帮会交流赛：随机抽签、比分录入、八强或十六强树状对阵、奖励管理。"><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0d1628;color:#e8effb;font:16px system-ui,-apple-system,sans-serif}main{max-width:1450px;margin:auto;padding:22px}h1{color:#f4c778}h2{font-size:20px}p{color:#acbdd2}.panel,.match{background:#1b2b40;border:1px solid #354e69;border-radius:14px;padding:17px;margin:14px 0}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}button,input,textarea{font:inherit;border-radius:8px}button{border:0;background:#eac27a;color:#1d2430;padding:12px 16px;cursor:pointer;font-weight:700}button.secondary{background:#344d69;color:white}button.danger{background:#7b3648;color:white}button:disabled{opacity:.45}textarea{width:100%;min-height:130px;padding:12px;background:#101d30;color:white;border:1px solid #4d627a}input[type=number]{width:60px;padding:9px;background:#101d30;color:white;border:1px solid #516b83;text-align:center}.hint{font-size:13px}.status{color:#9fe2b9}.rounds{display:flex;gap:16px;overflow-x:auto;padding-bottom:20px}.round{flex:0 0 260px}.round h3{text-align:center;color:#f0c67e}.match{padding:13px}.match .names{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:38px}.names span{overflow-wrap:anywhere;flex:1;min-width:0}.names b{white-space:nowrap;color:#f1c97d}.score{display:flex;gap:8px;align-items:center;margin:10px 0}.score button{padding:9px}.win{color:#83e2b4}.note{background:#263b52;padding:10px;border-radius:8px}.final{border-color:#e6b85f;box-shadow:0 0 0 1px #e6b85f}.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{background:#334c68;color:white}.tabs button.active{background:#eac27a;color:#172333}.hidden{display:none}.center{max-width:600px;margin:auto}#msg{min-height:24px;color:#a7e9bc}.bracket{display:grid;grid-template-columns:minmax(240px,1fr) minmax(260px,1fr) minmax(240px,1fr);gap:14px;align-items:start}.wing{display:flex;gap:10px;overflow-x:auto}.wing .round{flex-basis:235px}.wing.right{flex-direction:row-reverse}.wing.right .round{direction:ltr}.bracket .center{width:100%}@media(max-width:850px){.bracket{display:block}.wing{margin:12px 0}.bracket .center{margin:20px auto}}@media print{button,.tabs,.no-print{display:none!important}body{background:white;color:black}.panel,.match{color:black;background:white;border-color:#888}}
 .stage{margin:20px 0}.stage h3{color:#f0c67e}.stage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}.stage-grid .match{margin:0}.final-layout{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}.champion{text-align:center;color:#f0c67e;font-weight:700}.tabs{position:sticky;top:0;z-index:3;background:#0d1628;padding:10px 0}.tabs button{padding:10px 12px}@media(max-width:650px){main{padding:12px}.tabs{position:static}} 
 /* V54: independent 3v3 mode */
@@ -736,8 +736,8 @@ body>.quick-edit.v94-floating-editor .quick-add-person{flex:0 0 auto!important;w
 body>.quick-edit.v94-floating-editor .quick-edit-row{flex:0 0 auto!important;align-items:center!important}
 body>.quick-edit.v94-floating-editor .quick-save{min-height:46px!important;cursor:pointer!important;position:relative!important;z-index:1!important}
 @media(max-width:520px){body>.quick-edit.v94-floating-editor .quick-edit-row>select{flex:1 1 100%!important;width:100%!important}}
-</style></head><body><main><h1>牛牛利亚共和国 <small class="guild-subtitle">⚔️ 逆水寒 · 帮会插旗赛</small></h1>
-<div class="mode-switch" aria-label="比赛模式"><button id="modeOne" class="active" type="button">⚔️ 1V1 单人赛</button><button id="modeThree" type="button">🐮 3V3 团队赛</button></div>
+</style></head><body><main><h1>牛牛利亚共和国 <small class="guild-subtitle">⚔️ 逆水寒 · 帮会交流赛</small></h1>
+
 <div class="tabs"><button data-tab="List" class="active">① 参赛名单</button><button data-tab="Group">② 小组赛</button><button data-tab="Eight">③ 淘汰赛</button><button data-tab="Award">④ 奖励</button><button class="edit-mode-master no-print" type="button">✏️ 开启对阵修改</button><button class="nav-undo no-print" type="button" data-undo-mode="one">↶ 撤销修改</button><button id="reset" class="danger" type="button">↻ 重置比赛</button></div>
 
 <div id="resetDialog" class="reset-modal" role="dialog" aria-modal="true" aria-labelledby="resetDialogTitle" hidden>
@@ -749,24 +749,17 @@ body>.quick-edit.v94-floating-editor .quick-save{min-height:46px!important;curso
 </div>
 <p id="msg" role="status" aria-live="polite"></p>
 <section id="pageList"><div class="panel"><h2>参赛名单</h2><textarea id="names" placeholder="参赛人员"></textarea><div class="row roster-actions"><button id="saveNames">保存名单</button><button id="importBtn" class="secondary">📄 导入Excel</button><input id="file" type="file" accept=".xlsx,.xls,.csv,.tsv" hidden><button id="draw">🎲 随机生成1v1对阵</button></div><p id="count"></p></div></section>
-<section id="pageGroup" class="hidden"><div class="panel"><div class="stage-heading"><h2>⚔️ 小组赛</h2><span class="stage-rules">BO3</span></div><div id="groupMatches"></div><div id="addGroupOne" class="add-group-admin no-print"></div><div id="qualification"></div></div></section>
+<section id="pageGroup" class="hidden"><div class="panel"><div class="stage-heading"><h2>⚔️ 小组赛</h2><select id="groupBO" class="stage-rules" aria-label="小组赛赛制"><option value="1">BO1</option><option value="3">BO3</option><option value="5">BO5</option><option value="7">BO7</option><option value="9">BO9</option></select></div><div id="groupMatches"></div><div id="addGroupOne" class="add-group-admin no-print"></div><div id="qualification"></div></div></section>
 <section id="pageEight" class="hidden"><div class="panel"><div class="stage-heading"><h2>🏆 淘汰赛</h2><span class="stage-rules">十六强、八强、半决赛：BO3　｜　决赛、季军赛：BO5</span></div><div id="eightMatches"></div></div></section>
 <section id="pageAward" class="hidden"><div class="panel"><h2>奖项设置</h2><div id="awards"></div><button id="print" class="secondary">🎨 导出海报</button></div></section>
-<section id="teamApp" aria-label="3V3 团队赛">
-<div class="team-tabs"><button data-team-tab="roster" class="active">① 参赛名单</button><button data-team-tab="groups">② 小组赛</button><button data-team-tab="knockout">③ 淘汰赛</button><button data-team-tab="prizes">④ 奖励</button><button class="edit-mode-master no-print" type="button">✏️ 开启对阵修改</button><button class="nav-undo no-print" type="button" data-undo-mode="three">↶ 撤销修改</button><button id="teamReset" type="button">↻ 重置比赛</button></div>
 
-<div class="team-panel" id="teamRoster"><h2>参赛名单</h2><p class="team-note">每行一队，格式：<b>队伍名称 | 奶妈昵称 | DPS1昵称 | DPS2昵称</b></p><textarea id="teamInput" placeholder="参赛队伍"></textarea><div class="team-roster-actions"><button id="teamSave">保存名单</button><button id="teamImportBtn" class="secondary" type="button">📄 导入Excel</button><input id="teamFile" type="file" accept=".xlsx,.xls,.csv,.tsv" hidden><button id="teamDraw">🎲 随机生成3v3对阵</button></div><p id="teamCount"></p></div>
-<div class="team-panel" id="teamGroups" hidden><h2>⚔️ 小组赛</h2><div id="teamGroupContent"></div><div id="addGroupThree" class="add-group-admin no-print"></div></div>
-<div class="team-panel" id="teamBracket" hidden><h2>🏆 淘汰赛</h2><div id="teamBracketContent"></div></div>
-<div class="team-panel" id="teamPrizes" hidden><h2>奖项设置</h2><div class="team-prizes" id="teamPrizesFields"></div><button id="teamPoster">🎨 导出 3V3 海报</button></div>
-</section>
 </main><div id="reportControls" role="toolbar" aria-label="比赛报告操作"><strong>🐮 宣传海报预览</strong><button type="button" id="reportPrint">🖨️ 打印 / 保存 PDF</button><button type="button" id="reportPNG" class="secondary">🖼️ 下载海报 PNG</button><button type="button" id="reportBack" class="secondary">↩ 返回比赛</button><span id="reportFeedback" role="status" style="font-size:13px;color:#8b6578"></span></div><article id="printReport" aria-label="比赛结果打印报告"></article>
 
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script>
 (()=>{'use strict';
 const KEY='nsh_duel_v20_qualifier';const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const initial=()=>({names:[],groups:[],groupBye:null,fastByes:[],fastMode:false,groupScores:{},tieRounds:[],bracket:null,bracketScores:{},thirdScore:null,awards:{冠军:'288时装',亚军:'128时装',季军:'68时装',八强奖:'月卡一张',十六强奖:'奶茶一杯',参与奖:'柠檬茶'}});
+const initial=()=>({groupBO:3,names:[],groups:[],groupBye:null,fastByes:[],fastMode:false,groupScores:{},tieRounds:[],bracket:null,bracketScores:{},thirdScore:null,awards:{冠军:'288时装',亚军:'128时装',季军:'68时装',八强奖:'月卡一张',十六强奖:'奶茶一杯',参与奖:'柠檬茶'}});
 let s=initial();try{const old=JSON.parse(localStorage.getItem(KEY));if(old&&Array.isArray(old.names))s={...s,...old}}catch(e){}
 // Upgrade untouched default awards while keeping user-customized prizes.
 const awardDefaults={冠军:'288时装',亚军:'128时装',季军:'68时装',八强奖:'月卡一张',十六强奖:'奶茶一杯',参与奖:'柠檬茶'};
@@ -776,8 +769,9 @@ function persist(){try{localStorage.setItem(KEY,JSON.stringify(s));return true}c
 function say(t){const message=String(t||'');const visible=message.trim().startsWith('✓')?'':message;$('msg').textContent=visible}
 function shuffle(arr){arr=[...arr];for(let i=arr.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr}
 function show(t){for(const x of ['List','Group','Eight','Award']){$('page'+x).classList.toggle('hidden',x!==t);document.querySelector('[data-tab="'+x+'"]').classList.toggle('active',x===t)}render()}
-function groupWin(i){const sc=s.groupScores[i];if(!sc||!valid(sc[0],sc[1],2))return null;return sc[0]>sc[1]?s.groups[i][0]:s.groups[i][1]}
-function groupResult(){const wins=[];if(!s.groups.length&&!s.fastMode)return {ready:false,wins};if(s.fastMode){if(s.groupBye)wins.push({name:s.groupBye,score:'首轮轮空',tier:0})}else if(s.groupBye)wins.push({name:s.groupBye,score:'轮空',tier:0});for(let i=0;i<s.groups.length;i++){const w=groupWin(i);if(!w)return {ready:false,wins};const score=s.groupScores[i].map(Number);const loserScore=Math.min(score[0],score[1]);wins.push({name:w,score:loserScore===0?'2:0':'2:1',tier:loserScore===0?2:1})}return {ready:true,wins}}
+function groupNeed(){return ([1,3,5,7,9].includes(Number(s.groupBO))?Number(s.groupBO)+1:4)/2}
+function groupWin(i){const sc=s.groupScores[i];if(!sc||!valid(sc[0],sc[1],groupNeed()))return null;return sc[0]>sc[1]?s.groups[i][0]:s.groups[i][1]}
+function groupResult(){const wins=[];if(!s.groups.length&&!s.fastMode)return {ready:false,wins};if(s.fastMode){if(s.groupBye)wins.push({name:s.groupBye,score:'首轮轮空',tier:0})}else if(s.groupBye)wins.push({name:s.groupBye,score:'轮空',tier:0});for(let i=0;i<s.groups.length;i++){const w=groupWin(i);if(!w)return {ready:false,wins};const score=s.groupScores[i].map(Number);const loserScore=Math.min(score[0],score[1]);wins.push({name:w,score:groupNeed()+':'+loserScore,tier:groupNeed()-loserScore})}return {ready:true,wins}}
 function valid(a,b,n){return Number.isInteger(a)&&Number.isInteger(b)&&a>=0&&b>=0&&Math.max(a,b)===n&&Math.min(a,b)<n}
 // V103: 1V1 24+ entrants enter the sixteen-player knockout; 3V3 remains unchanged.
 function targetSize(){return s.names.length>=24?16:8}
@@ -795,7 +789,7 @@ function qualifierDraw(players,seats){
 function roundReady(round){return round.matches.every(m=>m.score===0||m.score===1)}
 function roundWinners(round){return [...(round.byes||[]),...round.matches.filter(m=>m.score===0||m.score===1).map(m=>m.score===0?m.a:m.b)]}
 function qualification(){
- const gr=groupResult();if(!gr.ready)return {ready:false,reason:'请先完成所有小组赛BO3比分。'};
+ const gr=groupResult();if(!gr.ready)return {ready:false,reason:'请先完成所有小组赛比分。'};
  if(s.fastMode){
   const first=[...gr.wins.map(x=>x.name)];
   const losers=s.groups.map((pair,i)=>pair.find(n=>n!==groupWin(i)));
@@ -803,7 +797,7 @@ function qualification(){
   let pool=losers,stage=1,roundIndex=0,info=[];
   while(pool.length>seats){
    const round=s.tieRounds[roundIndex];
-   if(!round||round.format!=='minimal'||round.tier!==3||round.stage!==stage||round.seats!==seats||JSON.stringify([...round.players].sort())!==JSON.stringify([...pool].sort()))return {ready:false,needRound:{tier:3,stage,players:pool,seats,index:roundIndex},chosen:first,info};
+   if(!round||round.format!=='minimal'||round.tier!==groupNeed()+1||round.stage!==stage||round.seats!==seats||JSON.stringify([...round.players].sort())!==JSON.stringify([...pool].sort()))return {ready:false,needRound:{tier:groupNeed()+1,stage,players:pool,seats,index:roundIndex},chosen:first,info};
    if(!roundReady(round))return {ready:false,pending:roundIndex,chosen:first,info};
    pool=roundWinners(round);info.push({tier:3,kind:'round',stage,players:round.players,winners:pool});stage++;roundIndex++;
   }
@@ -814,7 +808,7 @@ function qualification(){
  // Priority: 2:0 winners > 2:1 winners > first-round bye > losers.
  // First-round losers only compete for genuinely unfilled seats.
  const firstRoundLosers=s.groups.map((pair,i)=>pair.find(n=>n!==groupWin(i)));
- const tiers=[gr.wins.filter(x=>x.tier===2).map(x=>x.name),gr.wins.filter(x=>x.tier===1).map(x=>x.name),gr.wins.filter(x=>x.tier===0).map(x=>x.name)];
+ const tiers=Array.from({length:groupNeed()+1},(_,i)=>gr.wins.filter(x=>x.tier===groupNeed()-i).map(x=>x.name));
  if(targetSize()===16)tiers.push(firstRoundLosers);
  let chosen=[],roundIndex=0,info=[];
  for(let ti=0;ti<tiers.length;ti++){
@@ -847,8 +841,8 @@ function syncTie(){
  return q;
 }
 function clearLater(){s.tieRounds=[];s.bracket=null;s.bracketScores={};s.thirdScore=null}
-function draw(){if(s.names.length<8){say('当前版本至少需要8名选手才能生成八强对阵。');return}if((s.groups.length||s.fastMode)&&!confirm('重新抽签会清空当前所有比分，确定吗？'))return;const a=shuffle(s.names);s.fastMode=a.length<16;s.fastByes=[];s.groupBye=null;s.groups=[];if(s.fastMode){s.groupBye=a.length%2?a.pop():null;for(let i=0;i<a.length;i+=2)s.groups.push([a[i],a[i+1]]);}else{s.groupBye=a.length%2?a.pop():null;for(let i=0;i<a.length;i+=2)s.groups.push([a[i],a[i+1]]);}s.groupScores={};clearLater();persist();show('Group');say('✓ 已随机生成'+s.groups.length+'场BO3小组赛')}
-function saveGroup(i){const ia=$('g'+i+'A'),ib=$('g'+i+'B');if(!ia||!ib){say('比分输入框未就绪，请重新进入小组赛界面');return}const a=Number(ia.value),b=Number(ib.value);if(ia.value.trim()===''||ib.value.trim()===''||!valid(a,b,2)){say('第'+(i+1)+'组比分无效：只接受2:0、2:1、0:2或1:2');return}const drafts={};for(let j=0;j<s.groups.length;j++){if(j===i)continue;const x=$('g'+j+'A'),y=$('g'+j+'B');if(x&&y)drafts[j]=[x.value,y.value]}const old=s.groupScores[i];s.groupScores[i]=[a,b];if(!old||old[0]!==a||old[1]!==b)clearLater();const ok=persist();render();for(const [j,vals] of Object.entries(drafts)){const x=$('g'+j+'A'),y=$('g'+j+'B');if(x&&y){x.value=vals[0];y.value=vals[1]}}if(ok)say('✓ 第'+(i+1)+'组比分 '+a+':'+b+' 已保存，胜者：'+(a>b?s.groups[i][0]:s.groups[i][1]));else say('⚠ 第'+(i+1)+'组比分已更新，但浏览器禁止永久保存，请用 Safari 正式网址打开')}
+function draw(){if(s.names.length<8){say('当前版本至少需要8名选手才能生成八强对阵。');return}if((s.groups.length||s.fastMode)&&!confirm('重新抽签会清空当前所有比分，确定吗？'))return;const a=shuffle(s.names);s.fastMode=a.length<16;s.fastByes=[];s.groupBye=null;s.groups=[];if(s.fastMode){s.groupBye=a.length%2?a.pop():null;for(let i=0;i<a.length;i+=2)s.groups.push([a[i],a[i+1]]);}else{s.groupBye=a.length%2?a.pop():null;for(let i=0;i<a.length;i+=2)s.groups.push([a[i],a[i+1]]);}s.groupScores={};clearLater();persist();show('Group');say('✓ 已随机生成'+s.groups.length+'场BO'+(groupNeed()*2-1)+'小组赛')}
+function saveGroup(i){const ia=$('g'+i+'A'),ib=$('g'+i+'B');if(!ia||!ib){say('比分输入框未就绪，请重新进入小组赛界面');return}const a=Number(ia.value),b=Number(ib.value);if(ia.value.trim()===''||ib.value.trim()===''||!valid(a,b,groupNeed())){say('第'+(i+1)+'组比分无效：请按当前BO赛制录入');return}const drafts={};for(let j=0;j<s.groups.length;j++){if(j===i)continue;const x=$('g'+j+'A'),y=$('g'+j+'B');if(x&&y)drafts[j]=[x.value,y.value]}const old=s.groupScores[i];s.groupScores[i]=[a,b];if(!old||old[0]!==a||old[1]!==b)clearLater();const ok=persist();render();for(const [j,vals] of Object.entries(drafts)){const x=$('g'+j+'A'),y=$('g'+j+'B');if(x&&y){x.value=vals[0];y.value=vals[1]}}if(ok)say('✓ 第'+(i+1)+'组比分 '+a+':'+b+' 已保存，胜者：'+(a>b?s.groups[i][0]:s.groups[i][1]));else say('⚠ 第'+(i+1)+'组比分已更新，但浏览器禁止永久保存，请用 Safari 正式网址打开')}
 function seedBracket(){
  let q=syncTie(),target=targetSize();
  if(!q.ready){say('请先完成资格赛及全部BO1加赛');render();return}
@@ -895,17 +889,17 @@ function matchCard(a,b,score,need,key,disabled=false){
  const v=score||[0,0],off=!a||!b||disabled?'disabled':'';
  return `<div class="match ${need===3?'final':''}"><div class="names score-top">${playerLabel(a,w===a&&!!w)}<div class="score-direct no-print"><input aria-label="${esc(a||'选手A')}比分" type="number" min="0" max="${need}" value="${v[0]}" id="${key}A" data-auto="${key}" readonly title="点击加1分；按 Enter、Backspace 或 Delete 清零" ${off}><b>:</b><input aria-label="${esc(b||'选手B')}比分" type="number" min="0" max="${need}" value="${v[1]}" id="${key}B" data-auto="${key}" readonly title="点击加1分；按 Enter、Backspace 或 Delete 清零" ${off}></div>${playerLabel(b,w===b&&!!w,'right')}</div>${w?'<small class="match-winner">获胜：'+esc(w)+'</small>':''}</div>`;
 }
-function groupHTML(){if(!s.groups.length&&!s.fastMode)return '<div class="empty-stage"><span class="empty-stage-icon">🎲</span><p>暂无比赛对阵</p><small>请先在「参赛名单」中保存选手并随机抽签</small></div>';return `${s.fastMode?'<p class="qual-notice">⚡ 小人数快速赛：'+s.names.length+'人争8个名额，只需'+s.groups.length+'场BO3资格赛。抽签免赛：'+esc((s.fastByes||[]).join('、'))+'</p>':''}${s.groupBye?'<p class="qual-notice">🎟️ 首轮随机轮空：<strong>'+esc(s.groupBye)+'</strong>（独立候选，不计作2:0或2:1胜场）</p>':''}<div class="group-grid">${s.groups.map(([a,b],i)=>`<div>${'<h3 style="color:#edc47d;text-align:center">第'+(i+1)+'组</h3>'}${matchCard(a,b,s.groupScores[i],2,'g'+i)}</div>`).join('')}</div>`}
+function groupHTML(){if(!s.groups.length&&!s.fastMode)return '<div class="empty-stage"><span class="empty-stage-icon">🎲</span><p>暂无比赛对阵</p><small>请先在「参赛名单」中保存选手并随机抽签</small></div>';return `${s.fastMode?'<p class="qual-notice">⚡ 小人数快速赛：'+s.names.length+'人争8个名额，只需'+s.groups.length+'场BO'+(groupNeed()*2-1)+'资格赛。抽签免赛：'+esc((s.fastByes||[]).join('、'))+'</p>':''}${s.groupBye?'<p class="qual-notice">🎟️ 首轮随机轮空：<strong>'+esc(s.groupBye)+'</strong>（独立候选，不计作小组赛胜场）</p>':''}<div class="group-grid">${s.groups.map(([a,b],i)=>`<div>${'<h3 style="color:#edc47d;text-align:center">第'+(i+1)+'组</h3>'}${matchCard(a,b,s.groupScores[i],groupNeed(),'g'+i)}</div>`).join('')}</div>`}
 function qualHTML(){
  if(!s.groups.length)return '';
  const label=targetLabel(),gr=groupResult();
- if(!gr.ready)return '<div class="qual-section"><h3>'+label+'资格</h3><p>完成全部小组赛后，自动统计2:0、2:1胜者，并安排必要的BO1随机抽签加赛。</p></div>';
+ if(!gr.ready)return '<div class="qual-section"><h3>'+label+'资格</h3><p>完成全部小组赛后，自动按比分统计胜者，并安排必要的BO1随机抽签加赛。</p></div>';
  let q=syncTie();
- let html='<div class="qual-section"><h3>'+label+'资格 · BO1加赛</h3><p class="qual-notice">本次 '+s.names.length+' 人参赛，晋级 '+targetSize()+' 人。'+(s.fastMode?'公平快速赛：首轮胜者及唯一奇数轮空者先晋级，败者争夺剩余名额。':'')+'晋级优先级依次为2:0胜者、2:1胜者、首轮轮空选手'+(targetSize()===16&&s.names.length<32?'、首轮败者复活候选':'')+'（首轮轮空与资格赛抽签轮空分别记录）。若候选人数超过剩余名额，只安排必要的BO1淘汰加赛，部分选手随机获得资格赛轮空；正式淘汰赛没有轮空。</p>';
- html+='<table class="qual-table"><thead><tr><th>优先级</th><th>小组赛胜者</th><th>人数</th></tr></thead><tbody><tr><td>第一档 · 2:0</td><td>'+esc(gr.wins.filter(x=>x.tier===2).map(x=>x.name).join('、')||'无')+'</td><td>'+gr.wins.filter(x=>x.tier===2).length+'</td></tr><tr><td>第二档 · 2:1</td><td>'+esc(gr.wins.filter(x=>x.tier===1).map(x=>x.name).join('、')||'无')+'</td><td>'+gr.wins.filter(x=>x.tier===1).length+'</td></tr><tr><td>🍀 首轮轮空 · 独立候选</td><td>'+esc(gr.wins.filter(x=>x.tier===0).map(x=>x.name).join('、')||'无')+'</td><td>'+gr.wins.filter(x=>x.tier===0).length+'</td></tr><tr><td>第四档 · 首轮败者复活候选</td><td>'+esc(s.groups.map((pair,i)=>pair.find(n=>n!==groupWin(i))).join('、')||'无')+'</td><td>'+s.groups.length+'</td></tr></tbody></table>';
+ let html='<div class="qual-section"><h3>'+label+'资格 · BO1加赛</h3><p class="qual-notice">本次 '+s.names.length+' 人参赛，晋级 '+targetSize()+' 人。'+(s.fastMode?'公平快速赛：首轮胜者及唯一奇数轮空者先晋级，败者争夺剩余名额。':'')+'晋级优先级依次为胜者失局数从少到多、首轮轮空选手'+(targetSize()===16&&s.names.length<32?'、首轮败者复活候选':'')+'（首轮轮空与资格赛抽签轮空分别记录）。若候选人数超过剩余名额，只安排必要的BO1淘汰加赛，部分选手随机获得资格赛轮空；正式淘汰赛没有轮空。</p>';
+ html+='<table class="qual-table"><thead><tr><th>优先级</th><th>小组赛胜者</th><th>人数</th></tr></thead><tbody>'+Array.from({length:groupNeed()+1},(_,i)=>{const pool=gr.wins.filter(x=>x.tier===groupNeed()-i);return '<tr><td>'+(i===groupNeed()?'🍀 首轮轮空 · 独立候选':'第'+(i+1)+'档 · '+groupNeed()+':'+i)+'</td><td>'+esc(pool.map(x=>x.name).join('、')||'无')+'</td><td>'+pool.length+'</td></tr>'}).join('')+'<tr><td>首轮败者复活候选</td><td>'+esc(s.groups.map((pair,i)=>pair.find(n=>n!==groupWin(i))).join('、')||'无')+'</td><td>'+s.groups.length+'</td></tr></tbody></table>';
  for(let ri=0;ri<s.tieRounds.length;ri++){
   const r=s.tieRounds[ri];
-  html+='<div class="qual-section"><h3>'+(['2:0胜者','2:1胜者','首轮轮空候选','首轮败者复活'][r.tier]||'资格候选')+' · BO1资格淘汰赛'+(r.stage>1?'（第'+r.stage+'轮同分加赛）':'')+'</h3><p>'+r.players.length+'名选手争夺'+r.seats+'个名额，本轮'+r.matches.length+'场BO1，'+(r.byes||[]).length+'人资格赛抽签轮空。'+((r.byes||[]).length?'本轮免赛：'+esc(r.byes.join('、')):'')+'</p><div class="group-grid">';
+  html+='<div class="qual-section"><h3>'+(r.tier<groupNeed()?groupNeed()+':'+r.tier+'胜者':r.tier===groupNeed()?'首轮轮空候选':'首轮败者复活')+' · BO1资格淘汰赛'+(r.stage>1?'（第'+r.stage+'轮同分加赛）':'')+'</h3><p>'+r.players.length+'名选手争夺'+r.seats+'个名额，本轮'+r.matches.length+'场BO1，'+(r.byes||[]).length+'人资格赛抽签轮空。'+((r.byes||[]).length?'本轮免赛：'+esc(r.byes.join('、')):'')+'</p><div class="group-grid">';
   for(let mi=0;mi<r.matches.length;mi++){
    const m=r.matches[mi],key='tie_'+ri+'_'+mi;
    const points=Array.isArray(m.points)?m.points:(m.score===0?[1,0]:m.score===1?[0,1]:[0,0]);
@@ -964,7 +958,7 @@ function awards(){
 function setClickScore(key, side, nextValue){
   const left=$(key+'A'),right=$(key+'B');
   if(!left||!right||left.disabled||right.disabled)return;
-  const need=key.startsWith('tie_')?1:(key==='third'||key==='k'+finalStage()+'_0'?3:2);
+  const need=key.startsWith('tie_')?1:key[0]==='g'?groupNeed():(key==='third'||key==='k'+finalStage()+'_0'?3:2);
   const values=[Number(left.value)||0,Number(right.value)||0];
   const oldValue=values[side];
   nextValue=Math.max(0,Math.min(need,nextValue));
@@ -990,7 +984,7 @@ function setClickScore(key, side, nextValue){
     const old=s.groupScores[i];
     s.groupScores[i]=values;
     // Re-evaluate qualifications if an already completed match is edited.
-    if(old&&valid(old[0],old[1],2)&&
+    if(old&&valid(old[0],old[1],groupNeed())&&
        (old[0]!==values[0]||old[1]!==values[1]))clearLater();
   }else if(key==='third'){
     s.thirdScore=values;
@@ -1101,7 +1095,7 @@ function quickOneEditors(){
   const panel=document.createElement('div');panel.className='quick-edit no-print';panel.hidden=true;
   const closeEdit=document.createElement('button');closeEdit.type='button';closeEdit.className='v93-close';closeEdit.textContent='✕ 关闭修改';closeEdit.onclick=(e)=>{e.preventDefault();e.stopPropagation();closeFloatingEditor(panel)};panel.append(closeEdit);
   const names=s.names;const select=(current)=>{const el=document.createElement('select');names.forEach(n=>{const o=new Option(n,n);el.add(o)});el.value=current;return el};
-  const a=select(players[0]),b=select(players[1]);const policy=document.createElement('select');[['keep','保留本场比分'],['clear','清空本场比分（重新比赛）'],['a20','左方 2:0 获胜'],['a21','左方 2:1 获胜'],['b20','右方 2:0 获胜'],['b21','右方 2:1 获胜']].forEach(([v,t])=>policy.add(new Option(t,v)));
+  const a=select(players[0]),b=select(players[1]);const policy=document.createElement('select');[['keep','保留本场比分'],['clear','清空本场比分（重新比赛）'],...Array.from({length:groupNeed()},(_,i)=>['a'+i,'左方 '+groupNeed()+':'+i+' 获胜']),...Array.from({length:groupNeed()},(_,i)=>['b'+i,'右方 '+groupNeed()+':'+i+' 获胜'])].forEach(([v,t])=>policy.add(new Option(t,v)));
   if(stage!=='group'){for(const option of [...policy.options])if(!['keep','clear'].includes(option.value))option.remove()}
   const row=document.createElement('div');row.className='quick-edit-row';row.append(a,b);panel.append(row,policy);
   const addBox=document.createElement('div');addBox.className='quick-add-person';addBox.hidden=true;
@@ -1125,9 +1119,9 @@ function quickOneEditors(){
    adminSnapshot();
    if(stage==='group'){
     s.groups[i]=[a.value,b.value];
-    if(forfeit!==null)s.groupScores[i]=forfeit===0?[0,2]:[2,0];
+    if(forfeit!==null)s.groupScores[i]=forfeit===0?[0,groupNeed()]:[groupNeed(),0];
     else if(policy.value==='clear')delete s.groupScores[i];
-    else if(['a20','a21','b20','b21'].includes(policy.value)){const scores={a20:[2,0],a21:[2,1],b20:[0,2],b21:[1,2]};s.groupScores[i]=scores[policy.value]}
+    else if(/^[ab]\d+$/.test(policy.value)){const n=Number(policy.value.slice(1));s.groupScores[i]=policy.value[0]==='a'?[groupNeed(),n]:[n,groupNeed()]}
     if(changed||forfeit!==null||policy.value!=='keep')clearLater();
    }else{
     s.bracket.players.splice(i*2,2,a.value,b.value);
@@ -1198,6 +1192,7 @@ function renderAddGroupOne(){
  open.onclick=()=>{form.hidden=!form.hidden;open.textContent=form.hidden?'＋ 新增小组':'第'+(s.groups.length+1)+'组';if(!form.hidden)refresh()};
 }
 function render(){
+  $('groupBO').value=String(groupNeed()*2-1);
   if(document.activeElement!==$('names'))$('names').value=s.names.join('\n');
   $('count').textContent='当前 '+s.names.length+' 人';
   $('groupMatches').innerHTML=groupHTML();
@@ -1239,6 +1234,7 @@ function render(){
   });
 }
 function updateNames(arr){const names=[...new Set(arr.map(x=>String(x??'').trim()).filter(Boolean))];if(names.length<8){say('请至少提供8名选手；8–15人使用快速资格赛，16人以上沿用原赛制。');return}if(s.groups.length&&!confirm('更改名单将清空当前所有比赛数据，继续吗？'))return;s.names=names;s.groups=[];s.groupBye=null;s.fastMode=false;s.fastByes=[];s.groupScores={};clearLater();persist();render();say('✓ 已保存'+names.length+'名选手')}
+$('groupBO').onchange=()=>{const next=Number($('groupBO').value);if(next===groupNeed()*2-1)return;if(Object.keys(s.groupScores).length&&!confirm('更改赛制将清空小组赛比分及后续比赛，保留名单和对阵。继续吗？')){$('groupBO').value=String(groupNeed()*2-1);return}adminSnapshot();s.groupBO=next;s.groupScores={};clearLater();persist();render()};
 $('saveNames').onclick=()=>updateNames($('names').value.split(/\r?\n/));$('draw').onclick=draw;$('reset').onclick=()=>{const dlg=$('resetDialog');dlg.hidden=false;$('resetConfirm').focus();};
 function closeResetDialog(){$('resetDialog').hidden=true;$('reset').focus();}
 $('resetCancel').onclick=closeResetDialog;
@@ -1269,7 +1265,7 @@ function buildCompetitionReport(){
       <div class="poster-topline">✦ N I U N I U L I Y A ✦</div>
       <header class="poster-head">${logo}<div class="poster-guild">牛牛利亚共和国</div><div class="poster-sub">逆水寒手游 · 帮会活动</div></header>
       <div class="poster-hero"><div class="poster-kicker">⚔️ 1 V 1 · 荣 耀 之 战 ⚔️</div>
-        <div class="poster-big">帮会插旗赛</div><div class="poster-en">GUILD DUEL TOURNAMENT</div>
+        <div class="poster-big">帮会交流赛</div><div class="poster-en">GUILD DUEL TOURNAMENT</div>
         <div class="poster-hero-rule">以武会友 · 一决高下 · 角逐荣耀</div></div>
       <div class="poster-section-title"><span>✦</span> 丰 厚 奖 励 <span>✦</span></div>
       <div class="poster-prizes">
@@ -1281,7 +1277,7 @@ function buildCompetitionReport(){
         ${hasSixteenRound()?`<div><span>🥤 十六强奖励</span><strong>${award('十六强奖')}</strong></div>`:''}
         <div><span>🏅 八强奖励</span><strong>${award('八强奖')}</strong></div>
         <div><span>🎁 参与奖励</span><strong>${award('参与奖')}</strong></div></div>
-      <div class="poster-rules"><div class="poster-rules-title">比 赛 赛 制</div><div class="poster-rules-grid"><span>小组赛 / ${hasSixteenRound()?'十六强 / ':''}八强 / 半决赛 <b>BO3</b></span><span>决赛 / 季军赛 <b>BO5</b></span></div></div>
+      <div class="poster-rules"><div class="poster-rules-title">比 赛 赛 制</div><div class="poster-rules-grid"><span>小组赛 <b>BO${groupNeed()*2-1}</b></span><span>${hasSixteenRound()?'十六强 / ':''}八强 / 半决赛 <b>BO3</b></span><span>决赛 / 季军赛 <b>BO5</b></span></div></div>
       <div class="poster-call">✨ 欢迎帮会成员踊跃参与 ✨</div>
       <div class="poster-bottom">牛牛利亚共和国 · 以武会友 · 快乐插旗</div>
     </div>
@@ -1355,11 +1351,11 @@ async function downloadPosterPNG(){
     extraPrizes.forEach((p,i)=>{const three=extraPrizes.length===3,w=three?334:511,x=79+i*(three?354:531);
       rr(x,1142,w,120,17,'#fffafc','#e8ccd5');txt(p[0],x+w/2,1179,three?22:24,'#9a6b7e','800');txt(p[1],x+w/2,1229,three?29:34,'#704f63','900')});
     rr(79,1291,1042,144,20,'#fffafd','#e5c5d1');txt('比 赛 赛 制',600,1330,31,'#a15d78','900');
-    txt('小组赛 / '+(hasSixteenRound()?'十六强 / ':'')+'八强 / 半决赛   BO3',600,1368,29,'#7d6676');txt('决赛 / 季军赛   BO5',600,1407,29,'#7d6676');
+    txt('小组赛 BO'+(groupNeed()*2-1)+' / '+(hasSixteenRound()?'十六强 / ':'')+'八强 / 半决赛   BO3',600,1368,29,'#7d6676');txt('决赛 / 季军赛   BO5',600,1407,29,'#7d6676');
     txt('✨  欢迎帮会成员踊跃参与  ✨',600,1484,34,'#a55d78','900');txt('牛牛利亚共和国 · 以武会友 · 快乐插旗',600,1540,18,'#b38b9d');
     const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
     if(!blob)throw new Error('PNG 图片生成失败');
-    const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='牛牛利亚共和国_插旗赛宣传海报.png';document.body.appendChild(a);a.click();a.remove();
+    const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='牛牛利亚共和国_交流赛宣传海报.png';document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),30000);
     $('reportFeedback').textContent='已请求下载高清 PNG 海报（1200 × 1600）。';
   }catch(err){console.error(err);alert('下载海报 PNG 失败：'+(err.message||String(err)))}
@@ -1401,7 +1397,7 @@ async function adminAdjust(stage){
  else if(st===0){const at=ix*2;[s.bracket.players[at],s.bracket.players[at+1]]=[s.bracket.players[at+1],s.bracket.players[at]];s.bracketScores={};s.thirdScore=null}
  else{alert('后续轮次对阵由前一轮自动产生，请调整前一轮。')}
  }
- else{const need=isGroup?2:(third||st===f?3:2);const leftWins=method===1||method===2;const score=leftWins?[need,0]:[0,need];if(isGroup){s.groupScores[ix]=score;clearLater()}
+ else{const need=isGroup?groupNeed():(third||st===f?3:2);const leftWins=method===1||method===2;const score=leftWins?[need,0]:[0,need];if(isGroup){s.groupScores[ix]=score;clearLater()}
  else if(third)s.thirdScore=score;
  else{s.bracketScores[st+'_'+ix]=score;clearDescendants(st,ix)}
  }
@@ -1429,272 +1425,7 @@ document.querySelector('.tabs .nav-undo').addEventListener('click',event=>{
 });
 
 render();
-})();</script><script>
-(()=>{'use strict';
-const $=id=>document.getElementById(id), KEY='nsh_v54_team3_independent';
-const escapeHtml=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fresh=()=>({teams:[],groups:[],groupBye:null,fastByes:[],fastMode:false,groupScores:{},qualRounds:[],bracket:null,koScores:{},prizes:{冠军:'288时装',亚军:'128时装',季军:'68时装',八强奖:'月卡一张',参与奖:'柠檬茶'}});
-let state=fresh();try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&Array.isArray(v.teams))state={...fresh(),...v}}catch(e){}
-let tab='roster', mode='one';
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){alert('本地存储失败：'+e.message)}}
-function randomize(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function pair(a){const b=randomize(a),out=[];for(let i=0;i<b.length;i+=2)out.push([b[i],b[i+1]]);return out}
-function teamName(id){return state.teams.find(t=>t.id===id)?.name||id||'待定'}
-function memberText(id){const t=state.teams.find(t=>t.id===id);return t?`奶妈：${escapeHtml(t.heal)}　输出：${escapeHtml(t.dps1)}、${escapeHtml(t.dps2)}`:''}
-function isDone(v,max){return Array.isArray(v)&&v.length===2&&v.every(x=>Number.isInteger(x)&&x>=0&&x<=max)&&Math.max(...v)===max&&Math.min(...v)<max}
-function winner(m,score,max){return isDone(score,max)?m[score[0]>score[1]?0:1]:null}
-function scoreCard(m,key,max,label){
- const sc=stateScore(key)||[0,0];
- const group=key.startsWith('g')||key.startsWith('q');
- const names=m.map(id=>escapeHtml(teamName(id)));
- const buttons=[0,1].map(j=>`<button type="button" class="team-score" data-scorekey="${escapeHtml(key)}" data-side="${j}" title="点击加1；Enter、Backspace、Delete 清零">${sc[j]||0}</button>`);
- const duel=`<div class="team-duel-row"><span class="team-duel-name">${names[0]}</span><div class="team-duel-scores">${buttons[0]}<span class="team-duel-colon">:</span>${buttons[1]}</div><span class="team-duel-name right">${names[1]}</span></div>`;
- return group?`<div class="team-group-item"><h3 class="team-group-label">${escapeHtml(label)}</h3><div class="team-match match team-duel">${duel}</div></div>`:`<div class="team-match match team-ko-card">${duel}</div>`;
-}
-function stateScore(key){if(key.startsWith('g'))return state.groupScores[key.slice(1)];if(key.startsWith('q')){const [r,i]=key.slice(1).split('_').map(Number);return state.qualRounds[r]?.scores?.[i]}return state.koScores[key]}
-function setScore(key,side,n){const max=key.startsWith('g')||key.startsWith('q')?1:key==='final'||key==='third'?3:2;const score=[...(stateScore(key)||[0,0])];score[side]=Math.max(0,Math.min(max,n));if(score[0]===max&&score[1]===max)score[1-side]=max-1;
-if(key.startsWith('g')){state.groupScores[key.slice(1)]=score;state.qualRounds=[];state.bracket=null;state.koScores={}}
-else if(key.startsWith('q')){const [r,i]=key.slice(1).split('_').map(Number);state.qualRounds[r].scores[i]=score;state.qualRounds=state.qualRounds.slice(0,r+1);state.bracket=null;state.koScores={}}
-else{state.koScores[key]=score;const stage=key.startsWith('r8')?0:key.startsWith('semi')?1:2;if(stage===0){Object.keys(state.koScores).filter(k=>!k.startsWith('r8')).forEach(k=>delete state.koScores[k])}if(stage===1){delete state.koScores.final;delete state.koScores.third}}
-save();render()}
-function firstWinners(){if((!state.groups.length&&!state.fastMode)||!state.groups.every((m,i)=>isDone(state.groupScores[i],1)))return null;return [...(state.groupBye?[state.groupBye]:[]),...state.groups.map((m,i)=>winner(m,state.groupScores[i],1))]}
-// Minimal-match BO1 qualification for all team counts: eliminate only the excess; if more than half must be eliminated, repeat with the survivors.
-function qualified(){let current=firstWinners();if(!current)return null;if(state.fastMode){
- const first=[...current];const losers=state.groups.map((m,i)=>m.find(id=>id!==winner(m,state.groupScores[i],1)));
- current=losers;
- const seats=8-first.length;
- let r=0;
- while(current.length>seats){let matches,auto=[];const round=state.qualRounds[r];if(round&&JSON.stringify([...round.pool].sort())===JSON.stringify([...current].sort())){matches=round.matches;auto=round.auto}else{
- const shuffled=randomize(current),need=current.length-seats,gameCount=Math.min(need,Math.floor(current.length/2));matches=pair(shuffled.slice(0,gameCount*2));auto=shuffled.slice(gameCount*2);state.qualRounds=state.qualRounds.slice(0,r);state.qualRounds.push({pool:[...current],matches,auto,scores:{}});save();}
- const q=state.qualRounds[r];if(!matches.every((m,i)=>isDone(q.scores[i],1)))return {pending:r,round:q};
- current=[...auto,...matches.map((m,i)=>winner(m,q.scores[i],1))];r++;if(r>15)throw Error('资格赛轮次异常');}
- return {teams:[...first,...current]};
- }
- const reserved=state.groupBye?[state.groupBye]:[];current=current.filter(id=>!reserved.includes(id));const seats=8-reserved.length;let r=0;
-while(current.length>seats){let matches,auto=[];const round=state.qualRounds[r];if(round&&JSON.stringify([...round.pool].sort())===JSON.stringify([...current].sort())){matches=round.matches;auto=round.auto}else{
- const shuffled=randomize(current);const n=current.length;const need=n-seats;const gameCount=Math.min(need,Math.floor(n/2));const playCount=gameCount*2;matches=pair(shuffled.slice(0,playCount));auto=shuffled.slice(playCount);
- state.qualRounds=state.qualRounds.slice(0,r);state.qualRounds.push({pool:[...current],matches,auto,scores:{}});save();}
- const q=state.qualRounds[r];if(!matches.every((m,i)=>isDone(q.scores[i],1)))return {pending:r,round:q};
- current=[...auto,...matches.map((m,i)=>winner(m,q.scores[i],1))];r++;
- if(r>15)throw Error('资格赛轮次异常');
-}
-return {teams:[...reserved,...current]};}
-function bracketMatches(){if(!state.bracket)return null;const p=state.bracket;const r8=Array.from({length:4},(_,i)=>p.slice(i*2,i*2+2));const q=r8.map((m,i)=>winner(m,state.koScores['r8'+i],2));const semi=[[q[0],q[1]],[q[2],q[3]]];const sw=semi.map((m,i)=>m.every(Boolean)?winner(m,state.koScores['semi'+i],2):null);const losers=semi.map((m,i)=>sw[i]?m.find(x=>x!==sw[i]):null);return {r8,semi,final:sw,third:losers}}
-function quickTeamEditors(){
- const build=(host,stage,i,m)=>{
-  if(!host||!m?.every(Boolean))return;
-  const toggle=document.createElement('button');toggle.type='button';toggle.className='quick-edit-toggle no-print';toggle.textContent='✏️ 直接修改本场';
-  const panel=document.createElement('div');panel.className='quick-edit no-print';panel.hidden=true;
-  const closeEdit=document.createElement('button');closeEdit.type='button';closeEdit.className='v93-close';closeEdit.textContent='✕ 关闭修改';closeEdit.onclick=(e)=>{e.preventDefault();e.stopPropagation();closeFloatingEditor(panel)};panel.append(closeEdit);
-  const choose=id=>{const el=document.createElement('select');state.teams.forEach(t=>el.add(new Option(t.name,t.id)));el.value=id;return el};
-  const a=choose(m[0]),b=choose(m[1]);const policy=document.createElement('select');policy.add(new Option('保留本场比分','keep'));policy.add(new Option('清空本场比分（重新比赛）','clear'));
-  const row=document.createElement('div');row.className='quick-edit-row';row.append(a,b);panel.append(row,policy);
-  const addBox=document.createElement('div');addBox.className='quick-add-person';addBox.hidden=true;
-  const fields=['队伍名称','奶妈昵称','DPS1 昵称','DPS2 昵称'].map(placeholder=>{const input=document.createElement('input');input.placeholder=placeholder;return input});
-  const addRow=document.createElement('div');addRow.className='quick-edit-row';fields.forEach(x=>addRow.append(x));addBox.append(addRow);
-  const addConfirm=document.createElement('button');addConfirm.type='button';addConfirm.textContent='＋ 确认新增队伍';
-  addConfirm.onclick=()=>{const vals=fields.map(x=>x.value.trim());if(vals.some(x=>!x)){alert('请填写队名、奶妈和两名 DPS');return}if(new Set(vals.slice(1)).size!==3){alert('三名队员不能重复');return}if(state.teams.some(t=>t.name===vals[0])){alert('队伍名称已存在');return}const used=new Set(state.teams.flatMap(t=>[t.heal,t.dps1,t.dps2]));if(vals.slice(1).some(x=>used.has(x))){alert('队员昵称已被其他队伍使用');return}if(state.teams.length>=256){alert('队伍已达到上限');return}teamSnapshot();let id='t'+Date.now();while(state.teams.some(t=>t.id===id))id+='x';state.teams.push({id,name:vals[0],heal:vals[1],dps1:vals[2],dps2:vals[3]});save();for(const sel of [a,b])sel.add(new Option(vals[0],id));fields.forEach(x=>x.value='');addBox.hidden=true;alert('已新增 '+vals[0]+' 到参赛名单。当前对阵保持不变；需要替换时请手动选择新队伍并确认修改。')};
-  addBox.append(addConfirm);const hint=document.createElement('div');hint.className='quick-edit-note';hint.textContent='新增队伍保存到参赛名单；本场对阵需另点「保存本场」才会生效。';addBox.append(hint);
-  const addToggle=document.createElement('button');addToggle.type='button';addToggle.textContent='＋ 新增参赛队伍';addToggle.onclick=()=>{addBox.hidden=!addBox.hidden;if(!addBox.hidden)fields[0].focus()};panel.append(addToggle,addBox);
-
-  const actions=document.createElement('div');actions.className='quick-edit-row';
-  const apply=forfeit=>{
-   if(a.value===b.value){alert('同一场不能出现相同队伍');return}
-   const old=stage==='group'?state.groups[i]:state.bracket.slice(i*2,i*2+2);
-   const changed=old[0]!==a.value||old[1]!==b.value;
-   const occupied=stage==='group'?state.groups.flat().filter(x=>!old.includes(x)):state.bracket.filter(x=>!old.includes(x));
-   if(changed&&(occupied.includes(a.value)||occupied.includes(b.value))){alert('队伍已在其他场次，请先调整另一场或交换队伍');return}
-   // 无需原生 confirm，避免 Safari/Netlify 预览阻断按钮。
-   teamSnapshot();
-   if(stage==='group'){
-    state.groups[i]=[a.value,b.value];
-    if(forfeit!==null)state.groupScores[i]=forfeit===0?[0,1]:[1,0];
-    else if(policy.value==='clear')delete state.groupScores[i];
-    if(changed||forfeit!==null||policy.value==='clear'){state.qualRounds=[];state.bracket=null;state.koScores={}}
-   }else{
-    state.bracket.splice(i*2,2,a.value,b.value);
-    if(forfeit!==null)state.koScores['r8'+i]=forfeit===0?[0,2]:[2,0];
-    else if(policy.value==='clear')delete state.koScores['r8'+i];
-    if(changed||forfeit!==null||policy.value==='clear'){delete state.koScores['semi'+Math.floor(i/2)];delete state.koScores.final;delete state.koScores.third}
-   }
-   closeFloatingEditor(panel);save();render();
-  };
-  const action=document.createElement('select');[['save','保存更换'],['left','左方弃权'],['right','右方弃权']].forEach(([v,t])=>action.add(new Option(t,v)));actions.append(action);
-  const confirm=document.createElement('button');confirm.type='button';confirm.className='quick-save';confirm.textContent='✓ 确认修改';confirm.onclick=(event)=>{event.preventDefault();event.stopPropagation();try{apply(action.value==='left'?0:action.value==='right'?1:null)}catch(error){console.error(error);alert('操作失败：'+error.message)}};actions.append(confirm);
-  panel.append(actions);toggle.onclick=(e)=>{e.preventDefault();e.stopPropagation();toggleFloatingEditor(panel)};host.append(toggle,panel);
-  host.classList.add("editable-match");host.addEventListener("click",ev=>{if(!document.body.classList.contains("edit-mode-on")||ev.target.closest("button,input,select,textarea,.quick-edit,[data-scorekey],.score"))return;toggleFloatingEditor(panel);});
- };
- document.querySelectorAll('#teamGroupContent .team-group-layout > *').forEach((el,i)=>{if(i<state.groups.length)build(el,'group',i,state.groups[i])});
- document.querySelectorAll('#teamGroupContent .team-group-layout > *').forEach((el,i)=>{
-   if(i>=state.groups.length)return;
-   let btn=el.querySelector('.delete-group-button');
-   if(!btn){btn=document.createElement('button');btn.type='button';btn.className='delete-group-button';el.append(btn)}
-   btn.textContent='🗑 删除第'+(i+1)+'组';btn.onclick=(event)=>{event.preventDefault();event.stopPropagation();
-     if(btn.dataset.confirmDelete!=='yes'){btn.dataset.confirmDelete='yes';btn.textContent='⚠️ 再点一次确认删除第'+(i+1)+'组';return}
-     try{teamSnapshot();state.groups.splice(i,1);const next={};Object.entries(state.groupScores||{}).forEach(([key,value])=>{const n=Number(key);if(n<i)next[n]=value;else if(n>i)next[n-1]=value});state.groupScores=next;state.qualRounds=[];state.bracket=null;state.koScores={};save();render()}catch(error){console.error(error);alert('删除失败：'+error.message)}};
- });
- document.querySelectorAll('#teamBracketContent .ko-node[data-team-stage="r8"]').forEach(el=>{const i=Number(el.dataset.teamIndex);build(el,'ko',i,state.bracket?.slice(i*2,i*2+2))});
-}
-function renderAddGroupThree(){
- const host=$('addGroupThree');if(!host)return;
- host.replaceChildren();const open=document.createElement('button');open.type='button';open.className='add-group-open';open.textContent='＋ 新增小组';host.append(open);
- const form=document.createElement('div');form.className='add-group-form';form.hidden=true;host.append(form);
- const available=()=>state.teams.filter(t=>!state.groups.some(g=>g.includes(t.id)));
- const a=document.createElement('select'),b=document.createElement('select');
- for(const el of [a,b])el.setAttribute('aria-label','选择队伍');
- function refresh(){const prev=[a.value,b.value],pool=available();[a,b].forEach((el,i)=>{el.replaceChildren(new Option('选择队伍',''));pool.forEach(t=>el.add(new Option(t.name,t.id)));if(pool.some(t=>t.id===prev[i]))el.value=prev[i]})}
- const btn=document.createElement('button');btn.type='button';btn.textContent='✓ 添加小组';btn.onclick=()=>{const x=a.value,y=b.value;if(!x||!y||x===y){alert('请选择两支不同的未安排队伍');return}if(!available().some(t=>t.id===x)||!available().some(t=>t.id===y)){alert('队伍已在其他小组，请先调整原有对阵');return}try{localStorage.setItem('nsh_v66_3v3_history',JSON.stringify(state))}catch(e){}state.groups.push([x,y]);if(state.groupBye===x||state.groupBye===y)state.groupBye=null;state.qualRounds=[];state.bracket=null;state.koScores={};save();render()};
- form.append(a,b);
- const addToggle=document.createElement('button');addToggle.type='button';addToggle.textContent='＋ 新增参赛队伍';
- const addBox=document.createElement('div');addBox.className='add-group-new-entry';addBox.hidden=true;
- const fields=['队伍名称','奶妈昵称','DPS1 昵称','DPS2 昵称'].map(t=>{const input=document.createElement('input');input.type='text';input.placeholder=t;return input});
- const addTeam=document.createElement('button');addTeam.type='button';addTeam.textContent='✓ 保存新队伍';
- addTeam.onclick=()=>{const vals=fields.map(f=>f.value.trim());if(vals.some(v=>!v)){alert('请填写队名、奶妈及两名 DPS');return}if(new Set(vals.slice(1)).size!==3){alert('三名队员不能重复');return}if(state.teams.some(t=>t.name===vals[0])){alert('队名已存在');return}const used=new Set(state.teams.flatMap(t=>[t.heal,t.dps1,t.dps2]));if(vals.slice(1).some(v=>used.has(v))){alert('队员已报名其他队伍');return}if(state.teams.length>=256){alert('参赛队伍已达到上限');return}teamSnapshot();let id='t'+Date.now();while(state.teams.some(t=>t.id===id))id+='x';state.teams.push({id,name:vals[0],heal:vals[1],dps1:vals[2],dps2:vals[3]});save();refresh();fields.forEach(f=>f.value='');addBox.hidden=true;alert('已加入参赛名单：'+vals[0]+'。请选择该队伍参加新增小组。')};
- addToggle.onclick=()=>{addBox.hidden=!addBox.hidden;if(!addBox.hidden)fields[0].focus()};
- fields.forEach(f=>addBox.append(f));addBox.append(addTeam);const actionRow=document.createElement('div');actionRow.className='add-group-actions';actionRow.append(addToggle,btn);form.append(actionRow,addBox);
- const hint=document.createElement('small');hint.textContent='新增队伍仅加入名单，不会自动替换已有对阵；保存后可在上方选择。';form.append(hint);
- open.onclick=()=>{form.hidden=!form.hidden;open.textContent=form.hidden?'＋ 新增小组':'第'+(state.groups.length+1)+'组';if(!form.hidden)refresh()};
-}
-function render(){
- $('teamCount').textContent=`当前 ${state.teams.length} 支队伍（共 ${state.teams.length*3} 名玩家）`;
- if(document.activeElement!==$('teamInput'))$('teamInput').value=state.teams.map(t=>[t.name,t.heal,t.dps1,t.dps2].join(' | ')).join('\n');
- $('teamRoster').hidden=tab!=='roster';$('teamGroups').hidden=tab!=='groups';$('teamBracket').hidden=tab!=='knockout';$('teamPrizes').hidden=tab!=='prizes';
- document.querySelectorAll('[data-team-tab]').forEach(b=>b.classList.toggle('active',b.dataset.teamTab===tab));
- let h='';if(!state.groups.length&&!state.fastMode)h='<p class="team-note">请先保存队伍并随机抽签。</p>';else{
- h=(state.fastMode?'<p class="team-note">⚡ 小人数快速赛：'+state.teams.length+'队争8席，只需'+state.groups.length+'场BO1；抽签免赛：'+(state.fastByes||[]).map(teamName).map(escapeHtml).join('、')+'</p>':'')+'<h3>'+(state.fastMode?'八强资格赛':'第一轮 · 随机抽签')+'</h3>'+(state.groupBye?'<p class="team-note">🎟️ 首轮随机轮空：<strong>'+escapeHtml(teamName(state.groupBye))+'</strong>（自动进入八强资格筛选）</p>':'')+'<div class="group-grid team-group-layout">'+state.groups.map((m,i)=>scoreCard(m,'g'+i,1,`第${i+1}组`)).join('')+'</div>';
- const w=firstWinners();if(!w)h+='<p class="team-note">完成全部 BO1 比分后，将自动安排八强资格赛。</p>';else{
- const q=qualified();if(q?.pending!==undefined){const round=q.round;h+=`<h3>八强资格加赛 · 第 ${q.pending+1} 轮</h3><p class="team-note">首轮轮空队伍单独保留晋级席位：${state.groupBye?escapeHtml(teamName(state.groupBye)):'无'}</p><p class="team-note">本轮只安排 ${round.matches.length} 场必要的 BO1 加赛，${round.auto.length} 队资格赛抽签轮空（不等于首轮轮空）。${round.auto.length?'本轮免赛：'+round.auto.map(teamName).map(escapeHtml).join('、'):''}</p><div class="group-grid team-group-layout">`+round.matches.map((m,i)=>scoreCard(m,`q${q.pending}_${i}`,1,`资格赛 ${i+1}`)).join('')+'</div>'}
- else if(q?.teams?.length===8)h+='<p class="team-note">✅ 八强资格已确定，可在下方生成八强对阵。</p>';
- }}$('teamGroupContent').innerHTML=h;
- const q=qualified();let ko='';if(!q||!q.teams)ko='<p class="team-note">完成小组赛后生成八强对阵。</p>';else if(!state.bracket)ko='<p class="team-note">已产生 8 支晋级队伍，点击下方按钮随机生成八强对阵。</p><button id="teamSeed">🎲 生成八强淘汰赛</button>';else{
- const b=bracketMatches();const sections=[['八强赛 · BO3',b.r8,'r8',2],['半决赛 · BO3',b.semi,'semi',2],['🏆 决赛 · BO5',[b.final],'final',3],['🥉 季军赛 · BO5',[b.third],'third',3]];
- const card=(m,key,max,label)=>m.every(Boolean)?scoreCard(m,key,max,label):`<div class="team-match match team-wait"><strong>${label}</strong><p>等待上一轮结果</p></div>`;
- const column=(matches,indices,prefix,title,max)=>`<div class="ko-col"><h3>${title}</h3><div class="ko-stack">${indices.map(i=>`<div class="ko-node" data-team-stage="${prefix}" data-team-index="${i}">${card(matches[i],prefix+i,max,`第 ${i+1} 场`)}</div>`).join('')}</div></div>`;
- const champion=winner(b.final,state.koScores.final,3),bronze=winner(b.third,state.koScores.third,3);
- ko=`<div class="ko-scroll team-ko-scroll"><div class="ko-bracket team-ko-bracket"><svg class="ko-lines" aria-hidden="true"></svg><div class="ko-wing left">${column(b.r8,[0,1],'r8','八强赛 · 左半区',2)}${column(b.semi,[0],'semi','半决赛 · 左半区',2)}</div><div class="ko-center"><div class="ko-final-spot"><h3>🏆 决赛 · BO5</h3>${card(b.final,'final',3,'冠军争夺战')}<p class="champion">${champion?'冠军：'+escapeHtml(teamName(champion)):'冠军待定'}</p></div><div class="ko-third"><h2>🥉 季军赛 · BO5</h2>${card(b.third,'third',3,'季军争夺战')}<p class="champion">${bronze?'季军：'+escapeHtml(teamName(bronze)):'季军待定'}</p></div></div><div class="ko-wing right">${column(b.semi,[1],'semi','半决赛 · 右半区',2)}${column(b.r8,[2,3],'r8','八强赛 · 右半区',2)}</div></div></div>`;}
- $('teamBracketContent').innerHTML=ko;
- const teamGrid=document.querySelector('#teamGroupContent .team-group-layout');
- if(teamGrid){
-   let addCard=document.getElementById('addGroupThree');
-   if(!addCard){addCard=document.createElement('div');addCard.id='addGroupThree';addCard.className='add-group-admin no-print'}
-   teamGrid.appendChild(addCard);
-   renderAddGroupThree();
- }
- quickTeamEditors();
- if(tab==='knockout')requestAnimationFrame(drawTeamConnections);
- $('teamPrizesFields').innerHTML=Object.entries(state.prizes).map(([k,v])=>`<label for="pr_${escapeHtml(k)}">${escapeHtml(k)}</label><input id="pr_${escapeHtml(k)}" data-prize="${escapeHtml(k)}" value="${escapeHtml(v)}">`).join('');
- document.querySelectorAll('[data-scorekey]').forEach(b=>{b.addEventListener('click',()=>setScore(b.dataset.scorekey,Number(b.dataset.side),Number(b.textContent)+1));b.addEventListener('keydown',e=>{if(['Enter','Backspace','Delete'].includes(e.key)){e.preventDefault();setScore(b.dataset.scorekey,Number(b.dataset.side),0)}})});
- const seed=$('teamSeed');if(seed)seed.onclick=()=>{state.bracket=randomize(q.teams);state.koScores={};save();render()};
- document.querySelectorAll('[data-prize]').forEach(input=>input.onchange=()=>{state.prizes[input.dataset.prize]=input.value;save()});
-}
-function drawTeamConnections(){
- const root=document.querySelector('#teamBracketContent .team-ko-bracket');
- if(!root||!root.getClientRects().length)return;
- const svg=root.querySelector('.ko-lines');if(!svg)return;
- const box=root.getBoundingClientRect(),W=root.scrollWidth,H=root.scrollHeight;
- svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
- const pos=(sel)=>{const e=root.querySelector(sel);if(!e)return null;const r=e.getBoundingClientRect();return {l:r.left-box.left,r:r.right-box.left,y:(r.top+r.bottom)/2-box.top}};
- const node=(wing,stage,i)=>pos(`.ko-wing.${wing} .ko-node[data-team-stage="${stage}"][data-team-index="${i}"] .team-match`);
- const fin=pos('.ko-final-spot .team-match');let paths='';
- const line=(a,b)=>{if(!a||!b)return;const forward=b.l>=a.r;const x1=forward?a.r:a.l,x2=forward?b.l:b.r,mid=(x1+x2)/2;paths+=`<path d="M${x1},${a.y} H${mid} V${b.y} H${x2}" fill="none" stroke="#d5a64e" stroke-width="3" stroke-linecap="round"/>`};
- for(const [wing,offset] of [['left',0],['right',2]]){
-  const semi=node(wing,'semi',wing==='left'?0:1);
-  for(let i=0;i<2;i++)line(node(wing,'r8',offset+i),semi);
-  if(semi&&fin){const x1=wing==='left'?semi.r:semi.l,x2=wing==='left'?fin.l:fin.r;paths+=`<path d="M${x1},${semi.y} H${x2}" fill="none" stroke="#d5a64e" stroke-width="3"/>`}
- }
- svg.innerHTML=paths;
-}
-window.addEventListener('resize',()=>requestAnimationFrame(drawTeamConnections));
-function switchMode(m){mode=m;document.body.classList.toggle('mode3',m==='three');$('modeOne').classList.toggle('active',m==='one');$('modeThree').classList.toggle('active',m==='three');document.body.classList.remove('report-preview-active');if(m==='three')render();try{localStorage.setItem('nsh_v54_active_mode',m)}catch(e){}}
-$('modeOne').onclick=()=>switchMode('one');$('modeThree').onclick=()=>switchMode('three');
-document.querySelectorAll('[data-team-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.teamTab;render()});
-$('teamSave').onclick=()=>{const lines=$('teamInput').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(lines.length<8){alert('请至少填写8支队伍；8–15队使用快速资格赛。');return}if(lines.length>256){alert('最多支持 256 支队伍');return}
-const teams=[],names=new Set(),members=new Set();for(let i=0;i<lines.length;i++){const a=lines[i].split(/[|｜]/).map(x=>x.trim());if(a.length!==4||a.some(x=>!x)){alert(`第 ${i+1} 行必须填写：队名 | 奶妈 | DPS1 | DPS2`);return}if(names.has(a[0])||a.slice(1).some(x=>members.has(x))||new Set(a.slice(1)).size!==3){alert(`第 ${i+1} 行队名重复或成员重复报名`);return}names.add(a[0]);a.slice(1).forEach(x=>members.add(x));teams.push({id:'t'+i,name:a[0],heal:a[1],dps1:a[2],dps2:a[3]})}
-if(state.groups.length&&!confirm('修改队伍将清空 3V3 已有比赛进度，继续吗？'))return;
-state.teams=teams;state.groups=[];state.groupBye=null;state.fastMode=false;state.fastByes=[];state.groupScores={};state.qualRounds=[];state.bracket=null;state.koScores={};save();render();alert('已保存 '+teams.length+' 支队伍')};
-$('teamImportBtn').onclick=()=>$('teamFile').click();
-$('teamFile').onchange=async(e)=>{const file=e.target.files?.[0];if(!file)return;try{
- const data=await file.arrayBuffer();let rows=[];
- if(typeof XLSX!=='undefined'){
-  const book=XLSX.read(data,{type:'array'});rows=XLSX.utils.sheet_to_json(book.Sheets[book.SheetNames[0]],{header:1,defval:''});
- }else if(/\.(csv|tsv)$/i.test(file.name)){
-  const str=new TextDecoder().decode(data);rows=str.split(/\r?\n/).map(line=>line.split(/[,\t]/));
- }else throw new Error('Excel 读取组件未加载，请检查网络后重试');
- const cleaned=rows.map(row=>row.slice(0,4).map(v=>String(v??'').trim())).filter(row=>row.some(Boolean));
- if(cleaned.length&&/队伍|队名|team/i.test(cleaned[0][0]))cleaned.shift();
- $('teamInput').value=cleaned.map(row=>row.join(' | ')).join('\n');
- alert('已导入 '+cleaned.length+' 支队伍，请核对后点击「保存名单」。');
- }catch(err){alert('导入失败：'+err.message)}finally{e.target.value=''}
-};
-$('teamDraw').onclick=()=>{if(state.teams.length<8){alert('请先保存至少8支队伍');return}if(state.groups.length&&!confirm('重新抽签将清空 3V3 比分，继续吗？'))return;const pool=randomize(state.teams.map(x=>x.id));state.fastMode=pool.length<16;state.fastByes=[];state.groupBye=null;if(state.fastMode){state.groupBye=pool.length%2?pool.pop():null;state.groups=pair(pool);}else{state.groupBye=pool.length%2?pool.pop():null;state.groups=pair(pool);}state.groupScores={};state.qualRounds=[];state.bracket=null;state.koScores={};tab='groups';save();render()};
-$('teamReset').onclick=()=>{if(!confirm('确定重置 3V3 比赛？将清空队伍和比分，但保留 3V3 奖励。1V1 不受影响。'))return;const prizes={...state.prizes};state=fresh();state.prizes=prizes;save();tab='roster';render()};
-function posterMarkup(){const p=state.prizes,b=bracketMatches();const champ=b?winner(b.final,state.koScores.final,3):null;const runner=champ?b.final.find(x=>x!==champ):null;const third=b?winner(b.third,state.koScores.third,3):null;
-return `<div style="box-sizing:border-box;max-width:850px;margin:0 auto;padding:65px 36px;text-align:center;background:linear-gradient(150deg,#fff5ee,#ffeef5,#eaf7ff);color:#905675;border:9px double #e6bdcc;border-radius:26px;font-family:'Microsoft YaHei',sans-serif"><div style="font-size:64px">🐮</div><h1 style="font-size:42px">牛牛利亚共和国</h1><h2 style="font-size:36px">⚔️ 3V3 · 帮会团队赛</h2><p style="font-size:22px">1 奶妈 + 2 DPS · 自由组队</p><h2>🏆 荣耀之战 · 丰厚奖励</h2><div style="font-size:23px;line-height:2.5">🥇 冠军：${escapeHtml(p.冠军)}${champ?' · '+escapeHtml(teamName(champ)):''}<br>🥈 亚军：${escapeHtml(p.亚军)}${runner?' · '+escapeHtml(teamName(runner)):''}<br>🥉 季军：${escapeHtml(p.季军)}${third?' · '+escapeHtml(teamName(third)):''}<br>🏅 八强奖：${escapeHtml(p.八强奖)}<br>🎁 参与奖：${escapeHtml(p.参与奖)}</div><hr style="border:1px solid #e9c5d2"><h2>比赛赛制</h2><p style="font-size:22px;line-height:2">小组赛 / 八强资格加赛 · BO1<br>八强赛 / 半决赛 · BO3<br>决赛 / 季军赛 · BO5</p><p>✨ 以武会友 · 团队协作 · 快乐插旗 ✨</p></div>`}
-$('teamPoster').onclick=()=>{const inputs=document.querySelectorAll('[data-prize]');inputs.forEach(el=>state.prizes[el.dataset.prize]=el.value);save();$('printReport').innerHTML=posterMarkup();document.body.classList.add('report-preview-active');window.scrollTo(0,0)};
-// Capture 3v3 export events before legacy 1v1 listeners; 1v1 code is unchanged.
-$('reportPrint').addEventListener('click',e=>{if(mode!=='three')return;e.stopImmediatePropagation();$('printReport').innerHTML=posterMarkup();window.print()},true);
-$('reportPNG').addEventListener('click',async e=>{if(mode!=='three')return;e.stopImmediatePropagation();try{const c=document.createElement('canvas');c.width=1200;c.height=1600;const x=c.getContext('2d');const bg=x.createLinearGradient(0,0,1200,1600);bg.addColorStop(0,'#fff4ed');bg.addColorStop(1,'#eaf6ff');x.fillStyle=bg;x.fillRect(0,0,1200,1600);x.strokeStyle='#d6a5ba';x.lineWidth=8;x.strokeRect(35,35,1130,1530);x.textAlign='center';const txt=(t,y,size=35,color='#945b77')=>{x.fillStyle=color;x.font=`bold ${size}px sans-serif`;x.fillText(t,600,y,1070)};txt('牛牛利亚共和国',200,66);txt('3V3 · 帮会团队赛',300,54);txt('1 奶妈 + 2 DPS · 自由组队',375,32);txt('🏆 丰 厚 奖 励',515,49);let y=630;for(const [k,v] of Object.entries(state.prizes)){txt(k+'：'+v,y,37);y+=95}txt('比 赛 赛 制',1190,47);txt('小组赛 / 八强资格加赛 · BO1',1260,33);txt('八强赛 / 半决赛 · BO3',1320,33);txt('决赛 / 季军赛 · BO5',1380,33);txt('以武会友 · 团队协作 · 快乐插旗',1500,27);const blob=await new Promise(resolve=>c.toBlob(resolve,'image/png'));if(!blob)throw Error('图片生成失败');const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='牛牛利亚共和国_3V3宣传海报.png';a.click();setTimeout(()=>URL.revokeObjectURL(u),30000)}catch(err){alert('导出失败：'+err.message)}},true);
-// Legacy Ctrl+P listener is 1v1-specific; overwrite its report before print in 3v3 mode.
-window.addEventListener('beforeprint',()=>{if(mode==='three')$('printReport').innerHTML=posterMarkup()});
-
-// V66: 3V3 live adjustments with one-step undo.
-const TEAM_ADMIN_HISTORY='nsh_v66_3v3_history';
-function teamSnapshot(){try{localStorage.setItem(TEAM_ADMIN_HISTORY,JSON.stringify(state))}catch(e){}}
-async function teamUndo(){const old=localStorage.getItem(TEAM_ADMIN_HISTORY);if(!old){alert('暂无可撤销调整');return}if((await adjustUI('撤销最近一次3V3调整？',['确认撤销']))===null)return;state=JSON.parse(old);save();localStorage.removeItem(TEAM_ADMIN_HISTORY);render();alert('已恢复调整前状态')}
-async function teamPick(title,items){const n=await adjustUI(title,items);return n===null?-1:n}
-async function teamAdjust(which){
- if(which==='groups'&&!state.groups.length){alert('请先抽签');return}
- if(which==='knockout'&&!state.bracket){alert('请先生成八强');return}
- const phases=which==='groups'?['小组赛','资格加赛']:['八强赛','半决赛','决赛','季军赛'];
- const phase=await teamPick('选择阶段',phases);if(phase<0)return;
- let matches=[],keyFn, max,source;
- if(which==='groups'&&phase===0){matches=state.groups;keyFn=i=>'g'+i;max=1;source='group'}
- else if(which==='groups'){const round=await teamPick('选择资格赛轮次',state.qualRounds.map((_,i)=>'第'+(i+1)+'轮'));if(round<0)return;matches=state.qualRounds[round].matches;keyFn=i=>'q'+round+'_'+i;max=1;source='qual';sourceRound=round}
- else{const b=bracketMatches();matches=phase===0?b.r8:phase===1?b.semi:phase===2?[b.final]:[b.third];keyFn=i=>phase===0?'r8'+i:phase===1?'semi'+i:phase===2?'final':'third';max=phase>=2?3:2;source='ko'}
- const i=await teamPick('选择场次',matches.map((_,j)=>'第'+(j+1)+'场'));if(i<0)return;
- const m=matches[i];if(!m||!m[0]||!m[1]){alert('对阵尚未确定');return}
- const action=await teamPick(teamName(m[0])+' VS '+teamName(m[1])+'\n选择调整方式',['左方弃权 / 右方获胜','右方弃权 / 左方获胜','指定左方获胜','指定右方获胜','交换双方位置并清空比分（仅首轮）','替换队伍 / 与其他场次交换（仅小组赛或八强首轮）','修改队伍成员（不影响比分）','撤销最近一次调整']);if(action<0)return;
- if(action===7){teamUndo();return}
- if((action===4||action===5)&&!(source==='group'||source==='ko'&&phase===0)){alert('此阶段对阵由上一轮胜负决定，请先修改上一轮。');return}
- let side=0,replacement=null,found=null,memberIndex=null,newMember=null;
- if(action===5){side=await teamPick('选择替换位置',m.map(teamName));if(side<0)return;const pool=state.teams.filter(t=>t.id!==m[side]);const k=await teamPick('选择队伍；已在其他场次的队伍将交换位置',pool.map(t=>t.name));if(k<0)return;replacement=pool[k].id}
- if(action===6){side=await teamPick('选择要修改成员的队伍',m.map(teamName));if(side<0)return;memberIndex=await teamPick('选择成员角色',['奶妈','DPS1','DPS2']);if(memberIndex<0)return;newMember=await adjustUI('输入新的玩家昵称',[],'text');if(!newMember?.trim())return;newMember=newMember.trim();if(state.teams.some(t=>[t.heal,t.dps1,t.dps2].includes(newMember))){alert('该玩家已报名，不能重复');return}}
- if((await adjustUI('确认调整？将自动备份当前数据，受影响的后续比分可能被清空。',['确认调整']))===null)return;
- teamSnapshot();
- if(action===6){const t=state.teams.find(t=>t.id===m[side]);t[['heal','dps1','dps2'][memberIndex]]=newMember}
- else if(action===5){const old=m[side];if(source==='group'){state.groups[i][side]=replacement;for(let x=0;x<state.groups.length;x++)for(let y=0;y<2;y++)if((x!==i||y!==side)&&state.groups[x][y]===replacement){state.groups[x][y]=old;delete state.groupScores[x]}if(state.groupBye===replacement)state.groupBye=old;delete state.groupScores[i];state.qualRounds=[];state.bracket=null;state.koScores={}}
- else{const at=i*2+side;const pos=state.bracket.indexOf(replacement);state.bracket[at]=replacement;if(pos>=0)state.bracket[pos]=old;state.koScores={}}}
- else if(action===4){if(source==='group'){state.groups[i].reverse();delete state.groupScores[i];state.qualRounds=[];state.bracket=null;state.koScores={}}
- else{const at=i*2;[state.bracket[at],state.bracket[at+1]]=[state.bracket[at+1],state.bracket[at]];state.koScores={}}}
- else{const score=(action===1||action===2)?[max,0]:[0,max];if(source==='group'){state.groupScores[i]=score;state.qualRounds=[];state.bracket=null;state.koScores={}}
- else if(source==='qual'){state.qualRounds[sourceRound].scores[i]=score;state.qualRounds=state.qualRounds.slice(0,sourceRound+1);state.bracket=null;state.koScores={}}
- else{const key=keyFn(i);state.koScores[key]=score;if(phase===0)Object.keys(state.koScores).filter(k=>!k.startsWith('r8')).forEach(k=>delete state.koScores[k]);if(phase===1){delete state.koScores.final;delete state.koScores.third}}}
- save();render();alert('调整已保存。')
-}
-let sourceRound=0;
-for(const [id,which] of [['teamGroupContent','groups'],['teamBracketContent','knockout']]){const b=document.createElement('button');b.type='button';b.className='admin-adjust';b.textContent='✏️ 调整对阵 / 弃权 / 换人';b.onclick=()=>teamAdjust(which).catch(e=>alert('调整失败：'+e.message));/* replaced by inline match editors */}
-
-
-
-// V89: undo handler runs inside 3V3 state scope.
-document.querySelector('.team-tabs .nav-undo').addEventListener('click',event=>{
- const button=event.currentTarget;
- const raw=localStorage.getItem(TEAM_ADMIN_HISTORY);
- if(!raw){button.textContent='暂无可撤销记录';return}
- if(button.dataset.confirmUndo!=='yes'){
-   button.dataset.confirmUndo='yes';button.textContent='⚠ 再点确认撤销';return;
- }
- try{
-   const previous=JSON.parse(raw);
-   if(!previous||!Array.isArray(previous.teams))throw new Error('备份数据格式不正确');
-   state=previous;save();localStorage.removeItem(TEAM_ADMIN_HISTORY);
-   button.dataset.confirmUndo='';button.textContent='↶ 撤销修改';render();
- }catch(error){console.error(error);button.textContent='撤销失败：'+error.message}
-});
-
-render();if(localStorage.getItem('nsh_v54_active_mode')==='three')switchMode('three');
-})();
-</script><div id="adjustDialog" hidden role="dialog" aria-modal="true" aria-labelledby="adjustTitle"><div class="adjust-card"><h3 id="adjustTitle"></h3><div id="adjustBody"></div><div class="adjust-actions"><button id="adjustCancel" type="button">取消</button></div></div></div><script>
+})();</script><div id="adjustDialog" hidden role="dialog" aria-modal="true" aria-labelledby="adjustTitle"><div class="adjust-card"><h3 id="adjustTitle"></h3><div id="adjustBody"></div><div class="adjust-actions"><button id="adjustCancel" type="button">取消</button></div></div></div><script>
 window.adjustUI=function(title,options,kind='choice') {return new Promise(resolve=>{const root=document.getElementById('adjustDialog'),body=document.getElementById('adjustBody'),cancel=document.getElementById('adjustCancel');document.getElementById('adjustTitle').textContent=title;body.replaceChildren();root.hidden=false;let settled=false;function finish(v){if(settled)return;settled=true;root.hidden=true;body.replaceChildren();resolve(v)}cancel.onclick=()=>finish(null);if(kind==='text'){const input=document.createElement('input');input.placeholder='请输入新昵称';body.append(input);const ok=document.createElement('button');ok.className='adjust-choice';ok.textContent='确认输入';ok.onclick=()=>finish(input.value);body.append(ok);input.focus();input.onkeydown=e=>{if(e.key==='Enter')finish(input.value)}}else{const list=document.createElement('div');list.className='adjust-choices';options.forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.className='adjust-choice';b.textContent=name;b.onclick=()=>finish(i);list.append(b)});body.append(list)}})};
 </script>
 <script>
